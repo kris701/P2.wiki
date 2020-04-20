@@ -1,4 +1,0 @@
-- [To update the server backend code](https://github.com/kris701/P2-Project/wiki/To-update-the-server-backend-code)
-- [To run Unit test](https://github.com/kris701/P2-Project/wiki/To-run-Unit-test)
-- [If server instance does not stop](https://github.com/kris701/P2-Project/wiki/If-server-instance-does-not-stop)
-- [To start the server "permanently" in the background](https://github.com/kris701/P2-Project/wiki/To-start-the-server-%22permanently%22-in-the-background)
