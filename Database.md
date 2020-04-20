@@ -1,4 +1,0 @@
-- [MSSQL: Updating the DB project](https://github.com/kris701/P2-Project/wiki/MSSQL:-Updating-the-DB-project)
-- [MSSQL: Edit DB in VS2019](https://github.com/kris701/P2-Project/wiki/MSSQL:-Edit-DB-in-VS2019)
-- [MySQL: Use DB from home](https://github.com/kris701/P2-Project/wiki/MySQL:-Use-DB-from-home)
-- [MySQL: Edit DB in VS2019](https://github.com/kris701/P2-Project/wiki/MySQL:-Edit-DB-in-VS2019)
