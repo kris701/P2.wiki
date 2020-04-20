@@ -16,10 +16,10 @@ To connect to the database live, and edit it:
 4. Use the same credentials as above (step 3 to 6)
 5. You should now be connected to the DB
 6. To edit tables:
-  a. Right-click a table
-  b. Click "Open Table Definition"
-  c. Edit what you want
-  d. Click the update button in the top left corner
+    1. Right-click a table
+    2. Click "Open Table Definition"
+    3. Edit what you want
+    4. Click the update button in the top left corner
 7. To edit table data:
 a. Right-click a table
 b. Click "Show Table Data"
