@@ -12,18 +12,18 @@ To update the database project (only do this if database is complete):
 To connect to the database live, and edit it:
 1. Go to View => Server Explore
 2. Right-click "Data Connections"
-3. Clicl "Add Connection"
+3. Click "Add Connection"
 4. Use the same credentials as above (step 3 to 6)
 5. You should now be connected to the DB
 6. To edit tables:
-	a. Right-click a table
-	b. Click "Open Table Definition"
-	c. Edit what you want
-	d. Click the update button in the top left corner
+a. Right-click a table
+b. Click "Open Table Definition"
+c. Edit what you want
+d. Click the update button in the top left corner
 7. To edit table data:
-	a. Right-click a table
-	b. Click "Show Table Data"
-	c. Edit what data you want, every time you go to a new row, it automatically updates the database
+a. Right-click a table
+b. Click "Show Table Data"
+c. Edit what data you want, every time you go to a new row, it automatically updates the database
 
   For MySQL:
 To enable you to use the DB from home:
