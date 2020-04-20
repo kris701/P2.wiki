@@ -21,9 +21,9 @@ To connect to the database live, and edit it:
     3. Edit what you want
     4. Click the update button in the top left corner
 7. To edit table data:
-a. Right-click a table
-b. Click "Show Table Data"
-c. Edit what data you want, every time you go to a new row, it automatically updates the database
+    1. Right-click a table
+    2. Click "Show Table Data"
+    3. Edit what data you want, every time you go to a new row, it automatically updates the database
 
   For MySQL:
 To enable you to use the DB from home:
