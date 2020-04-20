@@ -1,3 +1,4 @@
+Editing For MSSQL: To connect to the database live, and edit it
 1. Go to View => Server Explore
 2. Right-click "Data Connections"
 3. Click "Add Connection"
