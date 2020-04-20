@@ -1,13 +1,15 @@
 # P2-Project Wiki
 - [**Home**](https://github.com/kris701/P2-Project/wiki)
-- [**Client side**](https://github.com/kris701/P2-Project/wiki/Client-side)
-- [**Database**](https://github.com/kris701/P2-Project/wiki/Database)
+- **Client side**
+    - [Uploading to ITS servers](https://github.com/kris701/P2-Project/wiki/Uploading-to-ITS-servers)
+- **Database**
     - [MSSQL: Updating the DB project](https://github.com/kris701/P2-Project/wiki/MSSQL:-Updating-the-DB-project)
     - [MSSQL: Edit DB in VS2019](https://github.com/kris701/P2-Project/wiki/MSSQL:-Edit-DB-in-VS2019)
     - [MySQL: Use DB from home](https://github.com/kris701/P2-Project/wiki/MySQL:-Use-DB-from-home)
     - [MySQL: Edit DB in VS2019](https://github.com/kris701/P2-Project/wiki/MySQL:-Edit-DB-in-VS2019)
-- [**Sensor Code**](https://github.com/kris701/P2-Project/wiki/Sensor-code)
-- [**Server side**](https://github.com/kris701/P2-Project/wiki/Server-side)
+- **Sensor Code**
+    - [To upload code to ESP](https://github.com/kris701/P2-Project/wiki/To-upload-code-to-ESP)
+- **Server side**
     - [To update the server backend code](https://github.com/kris701/P2-Project/wiki/To-update-the-server-backend-code)
     - [To run Unit test](https://github.com/kris701/P2-Project/wiki/To-run-Unit-test)
     - [If server instance does not stop](https://github.com/kris701/P2-Project/wiki/If-server-instance-does-not-stop)
