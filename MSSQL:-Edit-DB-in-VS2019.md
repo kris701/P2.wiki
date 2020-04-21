@@ -15,5 +15,5 @@ Editing For MSSQL: To connect to the database live, and edit it
 7. To edit table data:
     1. Right-click a table
     2. Click "Retrieve data"
-[Step 7.2](https://mrf9la.bn.files.1drv.com/y4mhnMvSJcxd_5RQer0tDGUB5zzdRtpiuLJYPMlNADg_fk9LqBfP6futLtiCOu0B_QWtcgTAyggf3JlbqyEm6xvkZlfdTXqtjR_yI0pD7LCcoU6M2LMzBPK_jb_9x5iup-l9mJHXcdcP5kl4504ko-T9ZjxQ3JQA_vpiCbw0prnC8JPc78LFFhDHiBo0neSLgckjwm6vZM7hO8z30WG11ZLXg?width=323&height=354&cropmode=none)
+![Step 7.2](https://mrf9la.bn.files.1drv.com/y4mhnMvSJcxd_5RQer0tDGUB5zzdRtpiuLJYPMlNADg_fk9LqBfP6futLtiCOu0B_QWtcgTAyggf3JlbqyEm6xvkZlfdTXqtjR_yI0pD7LCcoU6M2LMzBPK_jb_9x5iup-l9mJHXcdcP5kl4504ko-T9ZjxQ3JQA_vpiCbw0prnC8JPc78LFFhDHiBo0neSLgckjwm6vZM7hO8z30WG11ZLXg?width=323&height=354&cropmode=none)
     3. Edit what data you want, every time you go to a new row, it automatically updates the database
