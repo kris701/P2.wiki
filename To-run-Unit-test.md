@@ -8,6 +8,7 @@
 3. Install the packages "Mocha", "Chai" and "path"
 
 4. The tests should now show up under Test => Test Explore\
-![Step 4](https://lbhihw.bn.files.1drv.com/y4mnc1yHbSDltbuxoZXTBJh-GApwdqLkz6tsbzWhzo-XIzvirkPLyf-OubozpmO9Hj2IhVbfMnHfX235hC0-Y_UHgymRfGBHLMorpiVa26nMNo84RNKoYiXuDZq4VkaiYQU11jL5NhgzSdlVhHLdLQLCO7bi-4EBCKWyIuPeDy24eBpvSz2NVjHvN-4bxzwjQgWpes-h4HOWi8_E1FHUIUCGg?width=715&height=291&cropmode=none)
+![Step 4.1](https://lbhihw.bn.files.1drv.com/y4mnc1yHbSDltbuxoZXTBJh-GApwdqLkz6tsbzWhzo-XIzvirkPLyf-OubozpmO9Hj2IhVbfMnHfX235hC0-Y_UHgymRfGBHLMorpiVa26nMNo84RNKoYiXuDZq4VkaiYQU11jL5NhgzSdlVhHLdLQLCO7bi-4EBCKWyIuPeDy24eBpvSz2NVjHvN-4bxzwjQgWpes-h4HOWi8_E1FHUIUCGg?width=715&height=291&cropmode=none)
+![Step 4.2](https://mrhihw.bn.files.1drv.com/y4mafYa3ijib1XyNlBGrOlhI0dc5c-eqEZw3TckqkAmnXFjzObUaOmnVeBdA2zOB9cWfaZ1RwzhfWCta58-OSjoC7M9Cq7KzThePHaLCgmMU3n4OSgOTVIQ5HSzvWlTLnBOl3mtF3fLrM7igkZNyrK1xBl4IYmKODq_5e3mtZkl5evwwxNITIwzE2sSeVfed_JoYWQ3rC-nldPVtSjE08tubw?width=801&height=402&cropmode=none)
 
 5. If not try to go to Build => Build solution, and see if that makes them show
