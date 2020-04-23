@@ -1,3 +1,5 @@
+Disclaimer: We don't have this sub project anymore
+
 For MSSQL: To update the database project (only do this if database is complete)
 
 1. Remove all old files in the "Database" project
